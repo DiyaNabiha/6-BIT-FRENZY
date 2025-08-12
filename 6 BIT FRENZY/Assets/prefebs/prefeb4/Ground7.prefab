@@ -1,0 +1,2911 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &195616538749858429
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7443449940956980393}
+  m_Layer: 0
+  m_Name: CoinSpawnpoint (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: -5487077368411116049, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7443449940956980393
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 195616538749858429}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 14, y: 1.6, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5751221021196938685}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &234621421109676492
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8059432282052366348}
+  m_Layer: 0
+  m_Name: Nextpoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 8418204508859773708, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8059432282052366348
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 234621421109676492}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 67.99, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5751221021196938685}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3517567714037404485
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4702974541490873545}
+  m_Layer: 0
+  m_Name: CoinSpawnpoint
+  m_TagString: Untagged
+  m_Icon: {fileID: -5487077368411116049, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4702974541490873545
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3517567714037404485}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 57, y: 1.6, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5751221021196938685}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4615176935104360092
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3201192432863851963}
+  - component: {fileID: 4151258605577137748}
+  m_Layer: 0
+  m_Name: Grid
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3201192432863851963
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4615176935104360092}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3513168095880534087}
+  - {fileID: 5585105048270979209}
+  m_Father: {fileID: 5751221021196938685}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!156049354 &4151258605577137748
+Grid:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4615176935104360092}
+  m_Enabled: 1
+  m_CellSize: {x: 1, y: 1, z: 0}
+  m_CellGap: {x: 0, y: 0, z: 0}
+  m_CellLayout: 0
+  m_CellSwizzle: 0
+--- !u!1 &5704279733680385796
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2266677258618011778}
+  m_Layer: 0
+  m_Name: EnemySpawnPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 4162164826716764455, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2266677258618011778
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5704279733680385796}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 35.3, y: 1.1, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5751221021196938685}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6291184291390458104
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3513168095880534087}
+  - component: {fileID: 2767565978129370597}
+  - component: {fileID: 3503268433336998304}
+  - component: {fileID: 6709268994966029945}
+  - component: {fileID: 5422568966905199727}
+  - component: {fileID: 8013542520854371366}
+  m_Layer: 0
+  m_Name: Tilemap
+  m_TagString: Ground
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3513168095880534087
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6291184291390458104}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3201192432863851963}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1839735485 &2767565978129370597
+Tilemap:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6291184291390458104}
+  m_Enabled: 1
+  m_Tiles:
+  - first: {x: 4, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 20
+      m_TileSpriteIndex: 20
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 13, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 20
+      m_TileSpriteIndex: 20
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 22, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 20
+      m_TileSpriteIndex: 20
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 31, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 20
+      m_TileSpriteIndex: 20
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 40, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 20
+      m_TileSpriteIndex: 20
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 49, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 20
+      m_TileSpriteIndex: 20
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 58, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 20
+      m_TileSpriteIndex: 20
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  m_AnimatedTiles: {}
+  m_TileAssetArray:
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 7
+    m_Data: {fileID: 11400000, guid: d0361caf27647a14f9eaec9bdb5dcd5a, type: 2}
+  m_TileSpriteArray:
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 7
+    m_Data: {fileID: 1788165338, guid: 11c4e10e4cc0d3241814abf7c7dd429b, type: 3}
+  m_TileMatrixArray:
+  - m_RefCount: 7
+    m_Data:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+  m_TileColorArray:
+  - m_RefCount: 7
+    m_Data: {r: 1, g: 1, b: 1, a: 1}
+  m_TileObjectToInstantiateArray: []
+  m_AnimationFrameRate: 1
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Origin: {x: -9, y: -10, z: 0}
+  m_Size: {x: 76, y: 15, z: 1}
+  m_TileAnchor: {x: 0.5, y: 0.5, z: 0}
+  m_TileOrientation: 0
+  m_TileOrientationMatrix:
+    e00: 1
+    e01: 0
+    e02: 0
+    e03: 0
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: 0
+    e20: 0
+    e21: 0
+    e22: 1
+    e23: 0
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+--- !u!483693784 &3503268433336998304
+TilemapRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6291184291390458104}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: -421057875
+  m_SortingLayer: 4
+  m_SortingOrder: 0
+  m_ChunkSize: {x: 32, y: 32, z: 32}
+  m_ChunkCullingBounds: {x: 3.955, y: 0.23500001, z: 0}
+  m_MaxChunkCount: 16
+  m_MaxFrameAge: 16
+  m_SortOrder: 0
+  m_Mode: 0
+  m_DetectChunkCullingBounds: 0
+  m_MaskInteraction: 0
+--- !u!19719996 &6709268994966029945
+TilemapCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6291184291390458104}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 1
+  m_Offset: {x: 0, y: 0}
+  m_MaximumTileChangeCount: 1000
+  m_ExtrusionFactor: 0
+  m_UseDelaunayMesh: 0
+--- !u!50 &5422568966905199727
+Rigidbody2D:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6291184291390458104}
+  m_BodyType: 1
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDrag: 0
+  m_AngularDrag: 0.05
+  m_GravityScale: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 1
+  m_SleepingMode: 1
+  m_CollisionDetection: 1
+  m_Constraints: 0
+--- !u!66 &8013542520854371366
+CompositeCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6291184291390458104}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  m_GeometryType: 0
+  m_GenerationType: 0
+  m_EdgeRadius: 0
+  m_ColliderPaths:
+  - m_Collider: {fileID: 6709268994966029945}
+    m_ColliderPaths:
+    - - X: 568650048
+        Y: -9750000
+      - X: 569449984
+        Y: -9950000
+      - X: 570649984
+        Y: -10150000
+      - X: 571649984
+        Y: -10250000
+      - X: 574750016
+        Y: -10250000
+      - X: 577249984
+        Y: -9950000
+      - X: 578150016
+        Y: -10250000
+      - X: 582150016
+        Y: -10350000
+      - X: 582249984
+        Y: -10450001
+      - X: 584049984
+        Y: -10450001
+      - X: 586950016
+        Y: -10250000
+      - X: 588750016
+        Y: -10650001
+      - X: 591349952
+        Y: -10650001
+      - X: 593249984
+        Y: -10550001
+      - X: 595649984
+        Y: -10250000
+      - X: 596550016
+        Y: -10050000
+      - X: 597350016
+        Y: -9850000
+      - X: 599049984
+        Y: -9850000
+      - X: 600449984
+        Y: -10150000
+      - X: 602350016
+        Y: -10550001
+      - X: 606249984
+        Y: -10450001
+      - X: 608650048
+        Y: -9850000
+      - X: 611550016
+        Y: -9150000
+      - X: 612550016
+        Y: -9350000
+      - X: 615950016
+        Y: -9450000
+      - X: 618750016
+        Y: -8950000
+      - X: 619950016
+        Y: -8450000
+      - X: 621150016
+        Y: -8150000
+      - X: 621950016
+        Y: -8050000
+      - X: 624449984
+        Y: -7550000
+      - X: 625750016
+        Y: -6750000
+      - X: 628049984
+        Y: -4550000
+      - X: 629249984
+        Y: -2550000
+      - X: 629449984
+        Y: -1750000
+      - X: 629449984
+        Y: -50000
+      - X: 628350016
+        Y: 749999
+      - X: 627350016
+        Y: 1250000
+      - X: 625150016
+        Y: 1850000
+      - X: 623750016
+        Y: 1750000
+      - X: 621950016
+        Y: 1449999
+      - X: 620350016
+        Y: 1349999
+      - X: 618650048
+        Y: 1049999
+      - X: 615849984
+        Y: 1349999
+      - X: 612150016
+        Y: 1349999
+      - X: 609750016
+        Y: 1750000
+      - X: 607949952
+        Y: 1949999
+      - X: 602649984
+        Y: 1949999
+      - X: 600849984
+        Y: 1449999
+      - X: 600150016
+        Y: 1250000
+      - X: 596950016
+        Y: 1750000
+      - X: 593849984
+        Y: 1649999
+      - X: 591950016
+        Y: 1549999
+      - X: 589150016
+        Y: 1649999
+      - X: 586550016
+        Y: 1949999
+      - X: 585249984
+        Y: 2049999
+      - X: 584750016
+        Y: 2049999
+      - X: 583550016
+        Y: 1850000
+      - X: 582550016
+        Y: 1549999
+      - X: 581649984
+        Y: 1150000
+      - X: 579849984
+        Y: 1549999
+      - X: 579150016
+        Y: 1649999
+      - X: 578350016
+        Y: 1750000
+      - X: 574249984
+        Y: 1750000
+      - X: 572050048
+        Y: 1549999
+      - X: 570649984
+        Y: 1649999
+      - X: 567750016
+        Y: 1649999
+      - X: 564649984
+        Y: 1349999
+      - X: 563350016
+        Y: 1349999
+      - X: 562050048
+        Y: 1549999
+      - X: 560550016
+        Y: 1750000
+      - X: 557849984
+        Y: 1750000
+      - X: 556349952
+        Y: 1549999
+      - X: 554249984
+        Y: 1150000
+      - X: 552949952
+        Y: 1449999
+      - X: 550649984
+        Y: 1649999
+      - X: 545350016
+        Y: 1649999
+      - X: 543850048
+        Y: 1449999
+      - X: 542550016
+        Y: 1150000
+      - X: 541049984
+        Y: 650000
+      - X: 540550016
+        Y: 349999
+      - X: 540550016
+        Y: -1750000
+      - X: 540849984
+        Y: -2750000
+      - X: 541649984
+        Y: -4050000
+      - X: 542050048
+        Y: -4650000
+      - X: 543049984
+        Y: -5950000
+      - X: 544150016
+        Y: -6950000
+      - X: 545249984
+        Y: -7450000
+      - X: 547050048
+        Y: -8150000
+      - X: 548650048
+        Y: -8650000
+      - X: 551449984
+        Y: -9250000
+      - X: 553950016
+        Y: -9450000
+      - X: 558150016
+        Y: -9450000
+      - X: 558950016
+        Y: -10050000
+      - X: 560750016
+        Y: -10650001
+      - X: 561550016
+        Y: -10750000
+      - X: 565150016
+        Y: -10750000
+    - - X: 28650000
+        Y: -9750000
+      - X: 29450002
+        Y: -9950000
+      - X: 30650000
+        Y: -10150000
+      - X: 31650000
+        Y: -10250000
+      - X: 34750000
+        Y: -10250000
+      - X: 37250000
+        Y: -9950000
+      - X: 38150000
+        Y: -10250000
+      - X: 42150000
+        Y: -10350000
+      - X: 42250000
+        Y: -10450001
+      - X: 44050004
+        Y: -10450001
+      - X: 46950000
+        Y: -10250000
+      - X: 48750000
+        Y: -10650001
+      - X: 51350004
+        Y: -10650001
+      - X: 53250000
+        Y: -10550001
+      - X: 55650000
+        Y: -10250000
+      - X: 56549996
+        Y: -10050000
+      - X: 57350000
+        Y: -9850000
+      - X: 59049996
+        Y: -9850000
+      - X: 60450000
+        Y: -10150000
+      - X: 62350000
+        Y: -10550001
+      - X: 66250000
+        Y: -10450001
+      - X: 68650000
+        Y: -9850000
+      - X: 71550000
+        Y: -9150000
+      - X: 72550000
+        Y: -9350000
+      - X: 75950000
+        Y: -9450000
+      - X: 78750000
+        Y: -8950000
+      - X: 79950000
+        Y: -8450000
+      - X: 81150000
+        Y: -8150000
+      - X: 81950000
+        Y: -8050000
+      - X: 84450000
+        Y: -7550000
+      - X: 85750000
+        Y: -6750000
+      - X: 88050000
+        Y: -4550000
+      - X: 89249992
+        Y: -2550000
+      - X: 89450000
+        Y: -1750000
+      - X: 89450000
+        Y: -50000
+      - X: 88350000
+        Y: 749999
+      - X: 87350008
+        Y: 1250000
+      - X: 85149992
+        Y: 1850000
+      - X: 83750000
+        Y: 1750000
+      - X: 81950000
+        Y: 1449999
+      - X: 80350000
+        Y: 1349999
+      - X: 78650000
+        Y: 1049999
+      - X: 75850000
+        Y: 1349999
+      - X: 72150000
+        Y: 1349999
+      - X: 69750000
+        Y: 1750000
+      - X: 67950000
+        Y: 1949999
+      - X: 62650000
+        Y: 1949999
+      - X: 60850000
+        Y: 1449999
+      - X: 60150000
+        Y: 1250000
+      - X: 56949996
+        Y: 1750000
+      - X: 53850004
+        Y: 1649999
+      - X: 51950000
+        Y: 1549999
+      - X: 49150000
+        Y: 1649999
+      - X: 46550004
+        Y: 1949999
+      - X: 45250000
+        Y: 2049999
+      - X: 44750000
+        Y: 2049999
+      - X: 43550000
+        Y: 1850000
+      - X: 42550000
+        Y: 1549999
+      - X: 41650000
+        Y: 1150000
+      - X: 39850000
+        Y: 1549999
+      - X: 39150000
+        Y: 1649999
+      - X: 38350000
+        Y: 1750000
+      - X: 34250000
+        Y: 1750000
+      - X: 32050000
+        Y: 1549999
+      - X: 30650000
+        Y: 1649999
+      - X: 27750000
+        Y: 1649999
+      - X: 24650002
+        Y: 1349999
+      - X: 23350000
+        Y: 1349999
+      - X: 22050002
+        Y: 1549999
+      - X: 20550000
+        Y: 1750000
+      - X: 17850000
+        Y: 1750000
+      - X: 16350000
+        Y: 1549999
+      - X: 14250000
+        Y: 1150000
+      - X: 12950001
+        Y: 1449999
+      - X: 10650001
+        Y: 1649999
+      - X: 5350001
+        Y: 1649999
+      - X: 3850002
+        Y: 1449999
+      - X: 2550001
+        Y: 1150000
+      - X: 1050000
+        Y: 650000
+      - X: 550003
+        Y: 349999
+      - X: 550003
+        Y: -1750000
+      - X: 850000
+        Y: -2750000
+      - X: 1649999
+        Y: -4050000
+      - X: 2049999
+        Y: -4650000
+      - X: 3050003
+        Y: -5950000
+      - X: 4149999
+        Y: -6950000
+      - X: 5250001
+        Y: -7450000
+      - X: 7050001
+        Y: -8150000
+      - X: 8650000
+        Y: -8650000
+      - X: 11450000
+        Y: -9250000
+      - X: 13950000
+        Y: -9450000
+      - X: 18150000
+        Y: -9450000
+      - X: 18950000
+        Y: -10050000
+      - X: 20750000
+        Y: -10650001
+      - X: 21550000
+        Y: -10750000
+      - X: 25149998
+        Y: -10750000
+    - - X: 388650016
+        Y: -9750000
+      - X: 389449984
+        Y: -9950000
+      - X: 390649984
+        Y: -10150000
+      - X: 391650016
+        Y: -10250000
+      - X: 394749984
+        Y: -10250000
+      - X: 397249984
+        Y: -9950000
+      - X: 398149984
+        Y: -10250000
+      - X: 402150016
+        Y: -10350000
+      - X: 402249984
+        Y: -10450001
+      - X: 404049984
+        Y: -10450001
+      - X: 406949984
+        Y: -10250000
+      - X: 408750016
+        Y: -10650001
+      - X: 411349984
+        Y: -10650001
+      - X: 413250016
+        Y: -10550001
+      - X: 415649984
+        Y: -10250000
+      - X: 416549984
+        Y: -10050000
+      - X: 417350016
+        Y: -9850000
+      - X: 419049984
+        Y: -9850000
+      - X: 420449984
+        Y: -10150000
+      - X: 422350016
+        Y: -10550001
+      - X: 426249984
+        Y: -10450001
+      - X: 428650016
+        Y: -9850000
+      - X: 431549984
+        Y: -9150000
+      - X: 432550016
+        Y: -9350000
+      - X: 435950016
+        Y: -9450000
+      - X: 438750016
+        Y: -8950000
+      - X: 439949984
+        Y: -8450000
+      - X: 441150016
+        Y: -8150000
+      - X: 441949984
+        Y: -8050000
+      - X: 444449984
+        Y: -7550000
+      - X: 445750016
+        Y: -6750000
+      - X: 448050016
+        Y: -4550000
+      - X: 449249984
+        Y: -2550000
+      - X: 449449984
+        Y: -1750000
+      - X: 449449984
+        Y: -50000
+      - X: 448349984
+        Y: 749999
+      - X: 447350016
+        Y: 1250000
+      - X: 445149984
+        Y: 1850000
+      - X: 443750016
+        Y: 1750000
+      - X: 441949984
+        Y: 1449999
+      - X: 440349984
+        Y: 1349999
+      - X: 438650016
+        Y: 1049999
+      - X: 435849984
+        Y: 1349999
+      - X: 432150016
+        Y: 1349999
+      - X: 429749984
+        Y: 1750000
+      - X: 427949984
+        Y: 1949999
+      - X: 422649984
+        Y: 1949999
+      - X: 420849984
+        Y: 1449999
+      - X: 420149984
+        Y: 1250000
+      - X: 416949984
+        Y: 1750000
+      - X: 413849984
+        Y: 1649999
+      - X: 411949984
+        Y: 1549999
+      - X: 409150016
+        Y: 1649999
+      - X: 406549984
+        Y: 1949999
+      - X: 405250016
+        Y: 2049999
+      - X: 404749984
+        Y: 2049999
+      - X: 403549984
+        Y: 1850000
+      - X: 402550016
+        Y: 1549999
+      - X: 401650016
+        Y: 1150000
+      - X: 399850016
+        Y: 1549999
+      - X: 399150016
+        Y: 1649999
+      - X: 398349984
+        Y: 1750000
+      - X: 394249984
+        Y: 1750000
+      - X: 392050016
+        Y: 1549999
+      - X: 390649984
+        Y: 1649999
+      - X: 387750016
+        Y: 1649999
+      - X: 384650016
+        Y: 1349999
+      - X: 383349984
+        Y: 1349999
+      - X: 382050016
+        Y: 1549999
+      - X: 380550016
+        Y: 1750000
+      - X: 377849984
+        Y: 1750000
+      - X: 376349984
+        Y: 1549999
+      - X: 374249984
+        Y: 1150000
+      - X: 372949984
+        Y: 1449999
+      - X: 370649984
+        Y: 1649999
+      - X: 365349984
+        Y: 1649999
+      - X: 363850016
+        Y: 1449999
+      - X: 362550016
+        Y: 1150000
+      - X: 361049984
+        Y: 650000
+      - X: 360550016
+        Y: 349999
+      - X: 360550016
+        Y: -1750000
+      - X: 360849984
+        Y: -2750000
+      - X: 361650016
+        Y: -4050000
+      - X: 362050016
+        Y: -4650000
+      - X: 363050016
+        Y: -5950000
+      - X: 364150016
+        Y: -6950000
+      - X: 365250016
+        Y: -7450000
+      - X: 367050016
+        Y: -8150000
+      - X: 368650016
+        Y: -8650000
+      - X: 371450016
+        Y: -9250000
+      - X: 373950016
+        Y: -9450000
+      - X: 378149984
+        Y: -9450000
+      - X: 378950016
+        Y: -10050000
+      - X: 380750016
+        Y: -10650001
+      - X: 381549984
+        Y: -10750000
+      - X: 385149984
+        Y: -10750000
+    - - X: 298649984
+        Y: -9750000
+      - X: 299449984
+        Y: -9950000
+      - X: 300650016
+        Y: -10150000
+      - X: 301650016
+        Y: -10250000
+      - X: 304750016
+        Y: -10250000
+      - X: 307250016
+        Y: -9950000
+      - X: 308150016
+        Y: -10250000
+      - X: 312150016
+        Y: -10350000
+      - X: 312250016
+        Y: -10450001
+      - X: 314050016
+        Y: -10450001
+      - X: 316949984
+        Y: -10250000
+      - X: 318750016
+        Y: -10650001
+      - X: 321349984
+        Y: -10650001
+      - X: 323250016
+        Y: -10550001
+      - X: 325649984
+        Y: -10250000
+      - X: 326549984
+        Y: -10050000
+      - X: 327350016
+        Y: -9850000
+      - X: 329049984
+        Y: -9850000
+      - X: 330449984
+        Y: -10150000
+      - X: 332350016
+        Y: -10550001
+      - X: 336249984
+        Y: -10450001
+      - X: 338650016
+        Y: -9850000
+      - X: 341549984
+        Y: -9150000
+      - X: 342550016
+        Y: -9350000
+      - X: 345950016
+        Y: -9450000
+      - X: 348750016
+        Y: -8950000
+      - X: 349949984
+        Y: -8450000
+      - X: 351150016
+        Y: -8150000
+      - X: 351949984
+        Y: -8050000
+      - X: 354449984
+        Y: -7550000
+      - X: 355750016
+        Y: -6750000
+      - X: 358050016
+        Y: -4550000
+      - X: 359249984
+        Y: -2550000
+      - X: 359449984
+        Y: -1750000
+      - X: 359449984
+        Y: -50000
+      - X: 358349984
+        Y: 749999
+      - X: 357350016
+        Y: 1250000
+      - X: 355149984
+        Y: 1850000
+      - X: 353750016
+        Y: 1750000
+      - X: 351949984
+        Y: 1449999
+      - X: 350349984
+        Y: 1349999
+      - X: 348650016
+        Y: 1049999
+      - X: 345849984
+        Y: 1349999
+      - X: 342150016
+        Y: 1349999
+      - X: 339749984
+        Y: 1750000
+      - X: 337949984
+        Y: 1949999
+      - X: 332649984
+        Y: 1949999
+      - X: 330849984
+        Y: 1449999
+      - X: 330149984
+        Y: 1250000
+      - X: 326949984
+        Y: 1750000
+      - X: 323849984
+        Y: 1649999
+      - X: 321949984
+        Y: 1549999
+      - X: 319150016
+        Y: 1649999
+      - X: 316550016
+        Y: 1949999
+      - X: 315249984
+        Y: 2049999
+      - X: 314750016
+        Y: 2049999
+      - X: 313549984
+        Y: 1850000
+      - X: 312549984
+        Y: 1549999
+      - X: 311650016
+        Y: 1150000
+      - X: 309850016
+        Y: 1549999
+      - X: 309150016
+        Y: 1649999
+      - X: 308349984
+        Y: 1750000
+      - X: 304249984
+        Y: 1750000
+      - X: 302049984
+        Y: 1549999
+      - X: 300650016
+        Y: 1649999
+      - X: 297749984
+        Y: 1649999
+      - X: 294650016
+        Y: 1349999
+      - X: 293349984
+        Y: 1349999
+      - X: 292049984
+        Y: 1549999
+      - X: 290550016
+        Y: 1750000
+      - X: 287849984
+        Y: 1750000
+      - X: 286350016
+        Y: 1549999
+      - X: 284249984
+        Y: 1150000
+      - X: 282950016
+        Y: 1449999
+      - X: 280650016
+        Y: 1649999
+      - X: 275349984
+        Y: 1649999
+      - X: 273850016
+        Y: 1449999
+      - X: 272550016
+        Y: 1150000
+      - X: 271049984
+        Y: 650000
+      - X: 270550016
+        Y: 349999
+      - X: 270550016
+        Y: -1750000
+      - X: 270849984
+        Y: -2750000
+      - X: 271650016
+        Y: -4050000
+      - X: 272049984
+        Y: -4650000
+      - X: 273050016
+        Y: -5950000
+      - X: 274150016
+        Y: -6950000
+      - X: 275249984
+        Y: -7450000
+      - X: 277049984
+        Y: -8150000
+      - X: 278649984
+        Y: -8650000
+      - X: 281450016
+        Y: -9250000
+      - X: 283950016
+        Y: -9450000
+      - X: 288150016
+        Y: -9450000
+      - X: 288950016
+        Y: -10050000
+      - X: 290750016
+        Y: -10650001
+      - X: 291550016
+        Y: -10750000
+      - X: 295149984
+        Y: -10750000
+    - - X: 118650000
+        Y: -9750000
+      - X: 119450000
+        Y: -9950000
+      - X: 120650008
+        Y: -10150000
+      - X: 121650000
+        Y: -10250000
+      - X: 124750000
+        Y: -10250000
+      - X: 127250000
+        Y: -9950000
+      - X: 128149992
+        Y: -10250000
+      - X: 132150000
+        Y: -10350000
+      - X: 132250000
+        Y: -10450001
+      - X: 134050000
+        Y: -10450001
+      - X: 136950000
+        Y: -10250000
+      - X: 138750000
+        Y: -10650001
+      - X: 141350000
+        Y: -10650001
+      - X: 143250000
+        Y: -10550001
+      - X: 145650000
+        Y: -10250000
+      - X: 146550000
+        Y: -10050000
+      - X: 147350000
+        Y: -9850000
+      - X: 149050000
+        Y: -9850000
+      - X: 150450000
+        Y: -10150000
+      - X: 152350000
+        Y: -10550001
+      - X: 156250000
+        Y: -10450001
+      - X: 158650000
+        Y: -9850000
+      - X: 161550000
+        Y: -9150000
+      - X: 162549984
+        Y: -9350000
+      - X: 165950000
+        Y: -9450000
+      - X: 168750000
+        Y: -8950000
+      - X: 169949984
+        Y: -8450000
+      - X: 171150000
+        Y: -8150000
+      - X: 171950000
+        Y: -8050000
+      - X: 174450000
+        Y: -7550000
+      - X: 175750000
+        Y: -6750000
+      - X: 178050000
+        Y: -4550000
+      - X: 179250000
+        Y: -2550000
+      - X: 179450000
+        Y: -1750000
+      - X: 179450000
+        Y: -50000
+      - X: 178349984
+        Y: 749999
+      - X: 177350000
+        Y: 1250000
+      - X: 175150000
+        Y: 1850000
+      - X: 173750000
+        Y: 1750000
+      - X: 171950000
+        Y: 1449999
+      - X: 170350000
+        Y: 1349999
+      - X: 168650000
+        Y: 1049999
+      - X: 165849984
+        Y: 1349999
+      - X: 162150000
+        Y: 1349999
+      - X: 159750000
+        Y: 1750000
+      - X: 157950000
+        Y: 1949999
+      - X: 152650000
+        Y: 1949999
+      - X: 150850000
+        Y: 1449999
+      - X: 150150000
+        Y: 1250000
+      - X: 146950000
+        Y: 1750000
+      - X: 143850000
+        Y: 1649999
+      - X: 141950000
+        Y: 1549999
+      - X: 139150000
+        Y: 1649999
+      - X: 136550000
+        Y: 1949999
+      - X: 135250000
+        Y: 2049999
+      - X: 134750000
+        Y: 2049999
+      - X: 133549992
+        Y: 1850000
+      - X: 132550000
+        Y: 1549999
+      - X: 131650000
+        Y: 1150000
+      - X: 129850000
+        Y: 1549999
+      - X: 129150000
+        Y: 1649999
+      - X: 128350000
+        Y: 1750000
+      - X: 124250000
+        Y: 1750000
+      - X: 122050000
+        Y: 1549999
+      - X: 120650008
+        Y: 1649999
+      - X: 117750000
+        Y: 1649999
+      - X: 114650000
+        Y: 1349999
+      - X: 113350000
+        Y: 1349999
+      - X: 112050000
+        Y: 1549999
+      - X: 110550000
+        Y: 1750000
+      - X: 107850000
+        Y: 1750000
+      - X: 106350000
+        Y: 1549999
+      - X: 104250000
+        Y: 1150000
+      - X: 102950000
+        Y: 1449999
+      - X: 100650008
+        Y: 1649999
+      - X: 95350000
+        Y: 1649999
+      - X: 93850000
+        Y: 1449999
+      - X: 92550000
+        Y: 1150000
+      - X: 91049992
+        Y: 650000
+      - X: 90550000
+        Y: 349999
+      - X: 90550000
+        Y: -1750000
+      - X: 90850000
+        Y: -2750000
+      - X: 91650000
+        Y: -4050000
+      - X: 92050000
+        Y: -4650000
+      - X: 93050000
+        Y: -5950000
+      - X: 94150000
+        Y: -6950000
+      - X: 95250000
+        Y: -7450000
+      - X: 97050000
+        Y: -8150000
+      - X: 98650000
+        Y: -8650000
+      - X: 101450008
+        Y: -9250000
+      - X: 103950008
+        Y: -9450000
+      - X: 108150008
+        Y: -9450000
+      - X: 108950008
+        Y: -10050000
+      - X: 110750000
+        Y: -10650001
+      - X: 111550000
+        Y: -10750000
+      - X: 115150000
+        Y: -10750000
+    - - X: 478650016
+        Y: -9750000
+      - X: 479449984
+        Y: -9950000
+      - X: 480649984
+        Y: -10150000
+      - X: 481650016
+        Y: -10250000
+      - X: 484749984
+        Y: -10250000
+      - X: 487249984
+        Y: -9950000
+      - X: 488149984
+        Y: -10250000
+      - X: 492150016
+        Y: -10350000
+      - X: 492249984
+        Y: -10450001
+      - X: 494049984
+        Y: -10450001
+      - X: 496949984
+        Y: -10250000
+      - X: 498750016
+        Y: -10650001
+      - X: 501349984
+        Y: -10650001
+      - X: 503250016
+        Y: -10550001
+      - X: 505649984
+        Y: -10250000
+      - X: 506549984
+        Y: -10050000
+      - X: 507350016
+        Y: -9850000
+      - X: 509049984
+        Y: -9850000
+      - X: 510449984
+        Y: -10150000
+      - X: 512350016
+        Y: -10550001
+      - X: 516249984
+        Y: -10450001
+      - X: 518650016
+        Y: -9850000
+      - X: 521549984
+        Y: -9150000
+      - X: 522550016
+        Y: -9350000
+      - X: 525950016
+        Y: -9450000
+      - X: 528750016
+        Y: -8950000
+      - X: 529949984
+        Y: -8450000
+      - X: 531150016
+        Y: -8150000
+      - X: 531949984
+        Y: -8050000
+      - X: 534449984
+        Y: -7550000
+      - X: 535750016
+        Y: -6750000
+      - X: 538049984
+        Y: -4550000
+      - X: 539249984
+        Y: -2550000
+      - X: 539449984
+        Y: -1750000
+      - X: 539449984
+        Y: -50000
+      - X: 538350016
+        Y: 749999
+      - X: 537350016
+        Y: 1250000
+      - X: 535149984
+        Y: 1850000
+      - X: 533750016
+        Y: 1750000
+      - X: 531949984
+        Y: 1449999
+      - X: 530349984
+        Y: 1349999
+      - X: 528650016
+        Y: 1049999
+      - X: 525849984
+        Y: 1349999
+      - X: 522150016
+        Y: 1349999
+      - X: 519749984
+        Y: 1750000
+      - X: 517949984
+        Y: 1949999
+      - X: 512649984
+        Y: 1949999
+      - X: 510849984
+        Y: 1449999
+      - X: 510149984
+        Y: 1250000
+      - X: 506949984
+        Y: 1750000
+      - X: 503849984
+        Y: 1649999
+      - X: 501949984
+        Y: 1549999
+      - X: 499150016
+        Y: 1649999
+      - X: 496549984
+        Y: 1949999
+      - X: 495250016
+        Y: 2049999
+      - X: 494749984
+        Y: 2049999
+      - X: 493549984
+        Y: 1850000
+      - X: 492550016
+        Y: 1549999
+      - X: 491650016
+        Y: 1150000
+      - X: 489850016
+        Y: 1549999
+      - X: 489150016
+        Y: 1649999
+      - X: 488349984
+        Y: 1750000
+      - X: 484249984
+        Y: 1750000
+      - X: 482050016
+        Y: 1549999
+      - X: 480649984
+        Y: 1649999
+      - X: 477750016
+        Y: 1649999
+      - X: 474650016
+        Y: 1349999
+      - X: 473349984
+        Y: 1349999
+      - X: 472050016
+        Y: 1549999
+      - X: 470550016
+        Y: 1750000
+      - X: 467849984
+        Y: 1750000
+      - X: 466349984
+        Y: 1549999
+      - X: 464249984
+        Y: 1150000
+      - X: 462949984
+        Y: 1449999
+      - X: 460649984
+        Y: 1649999
+      - X: 455349984
+        Y: 1649999
+      - X: 453850016
+        Y: 1449999
+      - X: 452550016
+        Y: 1150000
+      - X: 451049984
+        Y: 650000
+      - X: 450550016
+        Y: 349999
+      - X: 450550016
+        Y: -1750000
+      - X: 450849984
+        Y: -2750000
+      - X: 451650016
+        Y: -4050000
+      - X: 452050016
+        Y: -4650000
+      - X: 453050016
+        Y: -5950000
+      - X: 454150016
+        Y: -6950000
+      - X: 455250016
+        Y: -7450000
+      - X: 457050016
+        Y: -8150000
+      - X: 458650016
+        Y: -8650000
+      - X: 461450016
+        Y: -9250000
+      - X: 463950016
+        Y: -9450000
+      - X: 468149984
+        Y: -9450000
+      - X: 468950016
+        Y: -10050000
+      - X: 470750016
+        Y: -10650001
+      - X: 471549984
+        Y: -10750000
+      - X: 475149984
+        Y: -10750000
+    - - X: 208650000
+        Y: -9750000
+      - X: 209450000
+        Y: -9950000
+      - X: 210650000
+        Y: -10150000
+      - X: 211650016
+        Y: -10250000
+      - X: 214750000
+        Y: -10250000
+      - X: 217250000
+        Y: -9950000
+      - X: 218150000
+        Y: -10250000
+      - X: 222150000
+        Y: -10350000
+      - X: 222250000
+        Y: -10450001
+      - X: 224050000
+        Y: -10450001
+      - X: 226950000
+        Y: -10250000
+      - X: 228750000
+        Y: -10650001
+      - X: 231350000
+        Y: -10650001
+      - X: 233250000
+        Y: -10550001
+      - X: 235650000
+        Y: -10250000
+      - X: 236550000
+        Y: -10050000
+      - X: 237350000
+        Y: -9850000
+      - X: 239050000
+        Y: -9850000
+      - X: 240450000
+        Y: -10150000
+      - X: 242350000
+        Y: -10550001
+      - X: 246250000
+        Y: -10450001
+      - X: 248650000
+        Y: -9850000
+      - X: 251550000
+        Y: -9150000
+      - X: 252549984
+        Y: -9350000
+      - X: 255950000
+        Y: -9450000
+      - X: 258750000
+        Y: -8950000
+      - X: 259949984
+        Y: -8450000
+      - X: 261150000
+        Y: -8150000
+      - X: 261950000
+        Y: -8050000
+      - X: 264450000
+        Y: -7550000
+      - X: 265750000
+        Y: -6750000
+      - X: 268050000
+        Y: -4550000
+      - X: 269249984
+        Y: -2550000
+      - X: 269449984
+        Y: -1750000
+      - X: 269449984
+        Y: -50000
+      - X: 268349984
+        Y: 749999
+      - X: 267350000
+        Y: 1250000
+      - X: 265150000
+        Y: 1850000
+      - X: 263750000
+        Y: 1750000
+      - X: 261950000
+        Y: 1449999
+      - X: 260350000
+        Y: 1349999
+      - X: 258650000
+        Y: 1049999
+      - X: 255849984
+        Y: 1349999
+      - X: 252150000
+        Y: 1349999
+      - X: 249750000
+        Y: 1750000
+      - X: 247950000
+        Y: 1949999
+      - X: 242650000
+        Y: 1949999
+      - X: 240849984
+        Y: 1449999
+      - X: 240150000
+        Y: 1250000
+      - X: 236950000
+        Y: 1750000
+      - X: 233850000
+        Y: 1649999
+      - X: 231950000
+        Y: 1549999
+      - X: 229150016
+        Y: 1649999
+      - X: 226550000
+        Y: 1949999
+      - X: 225250000
+        Y: 2049999
+      - X: 224750000
+        Y: 2049999
+      - X: 223550000
+        Y: 1850000
+      - X: 222549984
+        Y: 1549999
+      - X: 221650016
+        Y: 1150000
+      - X: 219850000
+        Y: 1549999
+      - X: 219150016
+        Y: 1649999
+      - X: 218349984
+        Y: 1750000
+      - X: 214250000
+        Y: 1750000
+      - X: 212050000
+        Y: 1549999
+      - X: 210650000
+        Y: 1649999
+      - X: 207750000
+        Y: 1649999
+      - X: 204650000
+        Y: 1349999
+      - X: 203349984
+        Y: 1349999
+      - X: 202050000
+        Y: 1549999
+      - X: 200550000
+        Y: 1750000
+      - X: 197850000
+        Y: 1750000
+      - X: 196350000
+        Y: 1549999
+      - X: 194250000
+        Y: 1150000
+      - X: 192950000
+        Y: 1449999
+      - X: 190650000
+        Y: 1649999
+      - X: 185350000
+        Y: 1649999
+      - X: 183850000
+        Y: 1449999
+      - X: 182550016
+        Y: 1150000
+      - X: 181050000
+        Y: 650000
+      - X: 180550000
+        Y: 349999
+      - X: 180550000
+        Y: -1750000
+      - X: 180849984
+        Y: -2750000
+      - X: 181650016
+        Y: -4050000
+      - X: 182050000
+        Y: -4650000
+      - X: 183050000
+        Y: -5950000
+      - X: 184150016
+        Y: -6950000
+      - X: 185250000
+        Y: -7450000
+      - X: 187050000
+        Y: -8150000
+      - X: 188650000
+        Y: -8650000
+      - X: 191450000
+        Y: -9250000
+      - X: 193950000
+        Y: -9450000
+      - X: 198150000
+        Y: -9450000
+      - X: 198950000
+        Y: -10050000
+      - X: 200750000
+        Y: -10650001
+      - X: 201550000
+        Y: -10750000
+      - X: 205150000
+        Y: -10750000
+  m_CompositePaths:
+    m_Paths:
+    - - {x: 29.335, y: 0.1349999}
+      - {x: 29.205002, y: 0.1549996}
+      - {x: 29.055002, y: 0.175}
+      - {x: 28.784996, y: 0.1749998}
+      - {x: 28.635002, y: 0.155}
+      - {x: 28.424992, y: 0.1150012}
+      - {x: 28.294998, y: 0.1450002}
+      - {x: 28.065002, y: 0.1649999}
+      - {x: 27.534996, y: 0.16499971}
+      - {x: 27.385002, y: 0.14499961}
+      - {x: 27.255001, y: 0.1149999}
+      - {x: 27.104996, y: 0.064998604}
+      - {x: 27.055002, y: 0.0349848}
+      - {x: 27.055002, y: -0.17500341}
+      - {x: 27.085, y: -0.2750025}
+      - {x: 27.165003, y: -0.4050016}
+      - {x: 27.204998, y: -0.4650002}
+      - {x: 27.305006, y: -0.5950017}
+      - {x: 27.415005, y: -0.6950017}
+      - {x: 27.525, y: -0.7449998}
+      - {x: 27.705002, y: -0.81500083}
+      - {x: 27.864998, y: -0.86499983}
+      - {x: 28.145004, y: -0.92500013}
+      - {x: 28.395002, y: -0.945}
+      - {x: 28.815008, y: -0.9450051}
+      - {x: 28.895004, y: -1.0050013}
+      - {x: 29.075005, y: -1.0650005}
+      - {x: 29.155003, y: -1.075}
+      - {x: 29.515001, y: -1.074999}
+      - {x: 29.865005, y: -0.9750017}
+      - {x: 29.945002, y: -0.99500054}
+      - {x: 30.065002, y: -1.015}
+      - {x: 30.165003, y: -1.025}
+      - {x: 30.475002, y: -1.0249999}
+      - {x: 30.725008, y: -0.9950018}
+      - {x: 30.815004, y: -1.0250001}
+      - {x: 31.215008, y: -1.0350072}
+      - {x: 31.225012, y: -1.0450001}
+      - {x: 31.405003, y: -1.045}
+      - {x: 31.695002, y: -1.0250009}
+      - {x: 31.875006, y: -1.065}
+      - {x: 32.135, y: -1.065}
+      - {x: 32.325, y: -1.055}
+      - {x: 32.565, y: -1.0249999}
+      - {x: 32.655003, y: -1.0049996}
+      - {x: 32.735004, y: -0.985}
+      - {x: 32.905003, y: -0.9850005}
+      - {x: 33.235004, y: -1.0550001}
+      - {x: 33.625004, y: -1.0449994}
+      - {x: 33.865, y: -0.985}
+      - {x: 34.155006, y: -0.9150011}
+      - {x: 34.255005, y: -0.935}
+      - {x: 34.595005, y: -0.94499964}
+      - {x: 34.875004, y: -0.894999}
+      - {x: 34.995003, y: -0.8449993}
+      - {x: 35.115005, y: -0.8149996}
+      - {x: 35.195, y: -0.805}
+      - {x: 35.445004, y: -0.75499773}
+      - {x: 35.575005, y: -0.6749982}
+      - {x: 35.805004, y: -0.4549968}
+      - {x: 35.925, y: -0.2549968}
+      - {x: 35.945, y: -0.1749972}
+      - {x: 35.94499, y: -0.0049921}
+      - {x: 35.834995, y: 0.075001}
+      - {x: 35.735, y: 0.1250006}
+      - {x: 35.514996, y: 0.18499981}
+      - {x: 35.375004, y: 0.17499991}
+      - {x: 35.194996, y: 0.1449999}
+      - {x: 35.035, y: 0.1349997}
+      - {x: 34.864998, y: 0.1050002}
+      - {x: 34.585, y: 0.1349999}
+      - {x: 34.215, y: 0.1350002}
+      - {x: 33.975, y: 0.175}
+      - {x: 33.794994, y: 0.1949999}
+      - {x: 33.264996, y: 0.19499901}
+      - {x: 33.01499, y: 0.1250008}
+      - {x: 32.694996, y: 0.17499991}
+      - {x: 32.385, y: 0.1649999}
+      - {x: 32.195, y: 0.155}
+      - {x: 31.915003, y: 0.165}
+      - {x: 31.655003, y: 0.1949998}
+      - {x: 31.525, y: 0.20499991}
+      - {x: 31.474998, y: 0.2049996}
+      - {x: 31.355, y: 0.1849997}
+      - {x: 31.254995, y: 0.1549992}
+      - {x: 31.164993, y: 0.1150019}
+      - {x: 30.985003, y: 0.1550002}
+      - {x: 30.914999, y: 0.1650002}
+      - {x: 30.835, y: 0.175}
+      - {x: 30.425, y: 0.17499991}
+      - {x: 30.204998, y: 0.1550001}
+      - {x: 30.065002, y: 0.1649999}
+      - {x: 29.774996, y: 0.1649998}
+      - {x: 29.464998, y: 0.1349999}
+    - - {x: 47.335, y: 0.1349999}
+      - {x: 47.205006, y: 0.1549996}
+      - {x: 47.055, y: 0.175}
+      - {x: 46.784996, y: 0.1749998}
+      - {x: 46.635, y: 0.155}
+      - {x: 46.42499, y: 0.1150012}
+      - {x: 46.294994, y: 0.1450002}
+      - {x: 46.065, y: 0.1649999}
+      - {x: 45.534996, y: 0.16499971}
+      - {x: 45.385002, y: 0.14499961}
+      - {x: 45.255, y: 0.1149999}
+      - {x: 45.104996, y: 0.064998604}
+      - {x: 45.055, y: 0.0349848}
+      - {x: 45.055, y: -0.17500341}
+      - {x: 45.085, y: -0.2750025}
+      - {x: 45.165, y: -0.4050015}
+      - {x: 45.205, y: -0.4650002}
+      - {x: 45.305004, y: -0.5950017}
+      - {x: 45.415005, y: -0.6950017}
+      - {x: 45.525, y: -0.7449998}
+      - {x: 45.705006, y: -0.81500083}
+      - {x: 45.865, y: -0.86499983}
+      - {x: 46.145004, y: -0.92500013}
+      - {x: 46.395, y: -0.945}
+      - {x: 46.815006, y: -0.9450051}
+      - {x: 46.895004, y: -1.0050013}
+      - {x: 47.075005, y: -1.0650005}
+      - {x: 47.155, y: -1.075}
+      - {x: 47.515003, y: -1.074999}
+      - {x: 47.86501, y: -0.9750017}
+      - {x: 47.945004, y: -0.9950006}
+      - {x: 48.065, y: -1.015}
+      - {x: 48.165, y: -1.025}
+      - {x: 48.475, y: -1.0249999}
+      - {x: 48.725006, y: -0.9950018}
+      - {x: 48.815002, y: -1.0250001}
+      - {x: 49.215008, y: -1.0350074}
+      - {x: 49.22501, y: -1.0450001}
+      - {x: 49.405, y: -1.045}
+      - {x: 49.695004, y: -1.0250009}
+      - {x: 49.875004, y: -1.065}
+      - {x: 50.135, y: -1.065}
+      - {x: 50.325, y: -1.055}
+      - {x: 50.565, y: -1.0249999}
+      - {x: 50.655003, y: -1.0049996}
+      - {x: 50.735004, y: -0.985}
+      - {x: 50.905003, y: -0.9850005}
+      - {x: 51.235004, y: -1.0550001}
+      - {x: 51.625004, y: -1.0449994}
+      - {x: 51.865, y: -0.985}
+      - {x: 52.155006, y: -0.9150011}
+      - {x: 52.255005, y: -0.935}
+      - {x: 52.595005, y: -0.94499964}
+      - {x: 52.875004, y: -0.894999}
+      - {x: 52.995003, y: -0.8449993}
+      - {x: 53.115005, y: -0.8149996}
+      - {x: 53.195, y: -0.805}
+      - {x: 53.445004, y: -0.75499773}
+      - {x: 53.575005, y: -0.6749982}
+      - {x: 53.805, y: -0.4549968}
+      - {x: 53.925, y: -0.2549968}
+      - {x: 53.945, y: -0.1749972}
+      - {x: 53.944984, y: -0.0049921}
+      - {x: 53.835003, y: 0.075001}
+      - {x: 53.735, y: 0.1250006}
+      - {x: 53.514996, y: 0.18499981}
+      - {x: 53.375004, y: 0.17499991}
+      - {x: 53.194996, y: 0.1449999}
+      - {x: 53.035, y: 0.1349997}
+      - {x: 52.864998, y: 0.1050002}
+      - {x: 52.585, y: 0.1349999}
+      - {x: 52.215, y: 0.1350002}
+      - {x: 51.975, y: 0.175}
+      - {x: 51.794994, y: 0.1949999}
+      - {x: 51.264996, y: 0.19499901}
+      - {x: 51.01499, y: 0.1250008}
+      - {x: 50.694996, y: 0.17499991}
+      - {x: 50.385, y: 0.1649999}
+      - {x: 50.195, y: 0.155}
+      - {x: 49.915, y: 0.165}
+      - {x: 49.655, y: 0.1949998}
+      - {x: 49.525, y: 0.20499991}
+      - {x: 49.474995, y: 0.2049996}
+      - {x: 49.355, y: 0.18499981}
+      - {x: 49.255, y: 0.1549992}
+      - {x: 49.164993, y: 0.1150019}
+      - {x: 48.985, y: 0.1550002}
+      - {x: 48.914997, y: 0.1650002}
+      - {x: 48.835, y: 0.175}
+      - {x: 48.425, y: 0.17499991}
+      - {x: 48.205, y: 0.1550001}
+      - {x: 48.065, y: 0.1649999}
+      - {x: 47.774998, y: 0.1649998}
+      - {x: 47.465, y: 0.1349999}
+    - - {x: 20.335001, y: 0.1349999}
+      - {x: 20.205002, y: 0.1549996}
+      - {x: 20.054998, y: 0.175}
+      - {x: 19.784998, y: 0.1749998}
+      - {x: 19.635, y: 0.155}
+      - {x: 19.424995, y: 0.1150012}
+      - {x: 19.294998, y: 0.1450002}
+      - {x: 19.064999, y: 0.1649999}
+      - {x: 18.534998, y: 0.16499971}
+      - {x: 18.384998, y: 0.14499961}
+      - {x: 18.255001, y: 0.115}
+      - {x: 18.104998, y: 0.0649985}
+      - {x: 18.055, y: 0.0349849}
+      - {x: 18.055002, y: -0.17500341}
+      - {x: 18.085001, y: -0.2750025}
+      - {x: 18.165003, y: -0.4050016}
+      - {x: 18.205, y: -0.4650002}
+      - {x: 18.305002, y: -0.5950017}
+      - {x: 18.415005, y: -0.6950017}
+      - {x: 18.525, y: -0.7449998}
+      - {x: 18.705002, y: -0.81500083}
+      - {x: 18.865, y: -0.86499983}
+      - {x: 19.145002, y: -0.92500013}
+      - {x: 19.395002, y: -0.945}
+      - {x: 19.815006, y: -0.9450051}
+      - {x: 19.895004, y: -1.0050013}
+      - {x: 20.075003, y: -1.0650005}
+      - {x: 20.155003, y: -1.075}
+      - {x: 20.515003, y: -1.074999}
+      - {x: 20.865007, y: -0.9750017}
+      - {x: 20.945004, y: -0.99500054}
+      - {x: 21.065, y: -1.015}
+      - {x: 21.165003, y: -1.025}
+      - {x: 21.475002, y: -1.0249999}
+      - {x: 21.725006, y: -0.9950018}
+      - {x: 21.815004, y: -1.0250001}
+      - {x: 22.215006, y: -1.0350072}
+      - {x: 22.225012, y: -1.0450001}
+      - {x: 22.405, y: -1.045}
+      - {x: 22.695005, y: -1.0250009}
+      - {x: 22.875004, y: -1.065}
+      - {x: 23.135, y: -1.065}
+      - {x: 23.325003, y: -1.055}
+      - {x: 23.565002, y: -1.0249999}
+      - {x: 23.655003, y: -1.0049996}
+      - {x: 23.735004, y: -0.985}
+      - {x: 23.905003, y: -0.9850005}
+      - {x: 24.235004, y: -1.0550001}
+      - {x: 24.625004, y: -1.0449994}
+      - {x: 24.865, y: -0.985}
+      - {x: 25.155006, y: -0.9150011}
+      - {x: 25.255001, y: -0.935}
+      - {x: 25.595003, y: -0.94499964}
+      - {x: 25.875002, y: -0.894999}
+      - {x: 25.995003, y: -0.8449993}
+      - {x: 26.115002, y: -0.8149996}
+      - {x: 26.195, y: -0.805}
+      - {x: 26.445004, y: -0.75499773}
+      - {x: 26.575003, y: -0.6749982}
+      - {x: 26.805002, y: -0.4549968}
+      - {x: 26.925, y: -0.2549968}
+      - {x: 26.944998, y: -0.1749972}
+      - {x: 26.944988, y: -0.0049921}
+      - {x: 26.834997, y: 0.075001}
+      - {x: 26.734999, y: 0.1250006}
+      - {x: 26.514996, y: 0.18499981}
+      - {x: 26.374998, y: 0.17499991}
+      - {x: 26.194998, y: 0.1449998}
+      - {x: 26.034998, y: 0.1349997}
+      - {x: 25.864998, y: 0.1050002}
+      - {x: 25.585, y: 0.1349999}
+      - {x: 25.214998, y: 0.1350002}
+      - {x: 24.975, y: 0.175}
+      - {x: 24.794998, y: 0.1949999}
+      - {x: 24.264997, y: 0.19499901}
+      - {x: 24.014996, y: 0.1250008}
+      - {x: 23.694998, y: 0.17499991}
+      - {x: 23.385002, y: 0.1649999}
+      - {x: 23.195, y: 0.155}
+      - {x: 22.915, y: 0.165}
+      - {x: 22.655, y: 0.1949998}
+      - {x: 22.524998, y: 0.20499991}
+      - {x: 22.474997, y: 0.2049996}
+      - {x: 22.355, y: 0.1849997}
+      - {x: 22.254997, y: 0.1549992}
+      - {x: 22.164993, y: 0.1150019}
+      - {x: 21.984999, y: 0.1550002}
+      - {x: 21.915, y: 0.1650002}
+      - {x: 21.834997, y: 0.175}
+      - {x: 21.425, y: 0.17499991}
+      - {x: 21.204998, y: 0.1550001}
+      - {x: 21.065, y: 0.1649999}
+      - {x: 20.774998, y: 0.1649998}
+      - {x: 20.464998, y: 0.1349999}
+    - - {x: 11.335002, y: 0.1349999}
+      - {x: 11.205003, y: 0.1549996}
+      - {x: 11.054998, y: 0.175}
+      - {x: 10.784999, y: 0.1749998}
+      - {x: 10.635001, y: 0.155}
+      - {x: 10.424994, y: 0.1150012}
+      - {x: 10.294998, y: 0.1450002}
+      - {x: 10.065001, y: 0.1649999}
+      - {x: 9.534999, y: 0.16499971}
+      - {x: 9.384998, y: 0.14499961}
+      - {x: 9.255, y: 0.1149999}
+      - {x: 9.104997, y: 0.064998604}
+      - {x: 9.055, y: 0.0349848}
+      - {x: 9.055001, y: -0.17500341}
+      - {x: 9.085002, y: -0.2750025}
+      - {x: 9.165001, y: -0.4050015}
+      - {x: 9.205, y: -0.4650002}
+      - {x: 9.305001, y: -0.5950017}
+      - {x: 9.415004, y: -0.6950017}
+      - {x: 9.525001, y: -0.7449998}
+      - {x: 9.705003, y: -0.81500083}
+      - {x: 9.865, y: -0.86499983}
+      - {x: 10.145002, y: -0.92500013}
+      - {x: 10.395002, y: -0.945}
+      - {x: 10.815008, y: -0.9450051}
+      - {x: 10.895005, y: -1.0050013}
+      - {x: 11.075003, y: -1.0650005}
+      - {x: 11.155002, y: -1.075}
+      - {x: 11.515003, y: -1.074999}
+      - {x: 11.865006, y: -0.9750017}
+      - {x: 11.945003, y: -0.99500054}
+      - {x: 12.065001, y: -1.015}
+      - {x: 12.165001, y: -1.025}
+      - {x: 12.475001, y: -1.0249999}
+      - {x: 12.725006, y: -0.9950018}
+      - {x: 12.815003, y: -1.0250001}
+      - {x: 13.215008, y: -1.0350072}
+      - {x: 13.225012, y: -1.0450001}
+      - {x: 13.405, y: -1.045}
+      - {x: 13.695005, y: -1.0250009}
+      - {x: 13.875004, y: -1.065}
+      - {x: 14.135, y: -1.065}
+      - {x: 14.325002, y: -1.055}
+      - {x: 14.5650015, y: -1.0249999}
+      - {x: 14.655002, y: -1.0049996}
+      - {x: 14.735003, y: -0.985}
+      - {x: 14.905004, y: -0.9850005}
+      - {x: 15.235003, y: -1.0550001}
+      - {x: 15.625004, y: -1.0449994}
+      - {x: 15.865, y: -0.985}
+      - {x: 16.155006, y: -0.9150011}
+      - {x: 16.255001, y: -0.935}
+      - {x: 16.595003, y: -0.94499964}
+      - {x: 16.875002, y: -0.894999}
+      - {x: 16.995003, y: -0.8449993}
+      - {x: 17.115002, y: -0.8149996}
+      - {x: 17.195, y: -0.805}
+      - {x: 17.445004, y: -0.75499773}
+      - {x: 17.575003, y: -0.6749982}
+      - {x: 17.805002, y: -0.4549968}
+      - {x: 17.925001, y: -0.2549968}
+      - {x: 17.945, y: -0.1749972}
+      - {x: 17.944988, y: -0.0049921}
+      - {x: 17.834997, y: 0.075001}
+      - {x: 17.734999, y: 0.1250006}
+      - {x: 17.514996, y: 0.18499981}
+      - {x: 17.374998, y: 0.17499991}
+      - {x: 17.194998, y: 0.1449998}
+      - {x: 17.034998, y: 0.1349997}
+      - {x: 16.864998, y: 0.1050002}
+      - {x: 16.585, y: 0.1349999}
+      - {x: 16.214998, y: 0.1350002}
+      - {x: 15.975, y: 0.175}
+      - {x: 15.794998, y: 0.1949999}
+      - {x: 15.264997, y: 0.19499901}
+      - {x: 15.014996, y: 0.1250008}
+      - {x: 14.694999, y: 0.17499991}
+      - {x: 14.385002, y: 0.1649999}
+      - {x: 14.195, y: 0.155}
+      - {x: 13.914999, y: 0.165}
+      - {x: 13.655, y: 0.1949998}
+      - {x: 13.524999, y: 0.20499991}
+      - {x: 13.474997, y: 0.2049996}
+      - {x: 13.354999, y: 0.1849997}
+      - {x: 13.254998, y: 0.1549992}
+      - {x: 13.164991, y: 0.1150019}
+      - {x: 12.984999, y: 0.1550002}
+      - {x: 12.914999, y: 0.1650002}
+      - {x: 12.834998, y: 0.175}
+      - {x: 12.424999, y: 0.17499991}
+      - {x: 12.204999, y: 0.1550001}
+      - {x: 12.065001, y: 0.1649999}
+      - {x: 11.774999, y: 0.1649998}
+      - {x: 11.464997, y: 0.1349999}
+    - - {x: 56.335003, y: 0.1349999}
+      - {x: 56.205006, y: 0.1549996}
+      - {x: 56.055004, y: 0.175}
+      - {x: 55.785, y: 0.1749998}
+      - {x: 55.634995, y: 0.155}
+      - {x: 55.42499, y: 0.1150012}
+      - {x: 55.294994, y: 0.1450002}
+      - {x: 55.065, y: 0.1649999}
+      - {x: 54.535004, y: 0.16499971}
+      - {x: 54.385006, y: 0.14499961}
+      - {x: 54.255, y: 0.1149999}
+      - {x: 54.105, y: 0.064998604}
+      - {x: 54.055004, y: 0.0349848}
+      - {x: 54.055004, y: -0.17500341}
+      - {x: 54.085, y: -0.2750025}
+      - {x: 54.165, y: -0.4050015}
+      - {x: 54.205006, y: -0.4650002}
+      - {x: 54.305, y: -0.5950017}
+      - {x: 54.41501, y: -0.6950017}
+      - {x: 54.524998, y: -0.7449998}
+      - {x: 54.705006, y: -0.81500083}
+      - {x: 54.865005, y: -0.86499983}
+      - {x: 55.145, y: -0.92500013}
+      - {x: 55.395, y: -0.945}
+      - {x: 55.81501, y: -0.9450051}
+      - {x: 55.895008, y: -1.0050013}
+      - {x: 56.075, y: -1.0650005}
+      - {x: 56.155003, y: -1.075}
+      - {x: 56.515003, y: -1.074999}
+      - {x: 56.865013, y: -0.9750017}
+      - {x: 56.945, y: -0.9950006}
+      - {x: 57.065, y: -1.015}
+      - {x: 57.165, y: -1.025}
+      - {x: 57.475002, y: -1.0249999}
+      - {x: 57.725006, y: -0.9950018}
+      - {x: 57.81501, y: -1.0250001}
+      - {x: 58.215008, y: -1.0350074}
+      - {x: 58.225014, y: -1.0450001}
+      - {x: 58.405, y: -1.045}
+      - {x: 58.695007, y: -1.0250009}
+      - {x: 58.875004, y: -1.065}
+      - {x: 59.134995, y: -1.065}
+      - {x: 59.325, y: -1.055}
+      - {x: 59.565, y: -1.0249999}
+      - {x: 59.655003, y: -1.0049996}
+      - {x: 59.735, y: -0.985}
+      - {x: 59.905, y: -0.9850005}
+      - {x: 60.235, y: -1.0550001}
+      - {x: 60.625, y: -1.0449994}
+      - {x: 60.865005, y: -0.985}
+      - {x: 61.15501, y: -0.9150011}
+      - {x: 61.255, y: -0.935}
+      - {x: 61.595, y: -0.94499964}
+      - {x: 61.875004, y: -0.894999}
+      - {x: 61.995003, y: -0.8449993}
+      - {x: 62.115, y: -0.8149996}
+      - {x: 62.195004, y: -0.805}
+      - {x: 62.445007, y: -0.75499773}
+      - {x: 62.575, y: -0.6749982}
+      - {x: 62.805, y: -0.4549968}
+      - {x: 62.925, y: -0.2549968}
+      - {x: 62.945, y: -0.1749972}
+      - {x: 62.944984, y: -0.0049921}
+      - {x: 62.835003, y: 0.075001}
+      - {x: 62.735, y: 0.1250006}
+      - {x: 62.514996, y: 0.18499981}
+      - {x: 62.375004, y: 0.17499991}
+      - {x: 62.195004, y: 0.1449998}
+      - {x: 62.035004, y: 0.1349997}
+      - {x: 61.864998, y: 0.1050002}
+      - {x: 61.585, y: 0.1349999}
+      - {x: 61.215004, y: 0.1350002}
+      - {x: 60.975002, y: 0.175}
+      - {x: 60.794994, y: 0.1949999}
+      - {x: 60.26499, y: 0.19499901}
+      - {x: 60.014996, y: 0.1250008}
+      - {x: 59.695004, y: 0.17499991}
+      - {x: 59.385, y: 0.1649999}
+      - {x: 59.195004, y: 0.155}
+      - {x: 58.915, y: 0.165}
+      - {x: 58.655003, y: 0.1949998}
+      - {x: 58.524998, y: 0.20499991}
+      - {x: 58.475002, y: 0.2049996}
+      - {x: 58.355003, y: 0.1849997}
+      - {x: 58.255, y: 0.1549992}
+      - {x: 58.164993, y: 0.1150019}
+      - {x: 57.985, y: 0.1550002}
+      - {x: 57.915, y: 0.1650002}
+      - {x: 57.835003, y: 0.175}
+      - {x: 57.425, y: 0.17499991}
+      - {x: 57.205006, y: 0.1550001}
+      - {x: 57.065, y: 0.1649999}
+      - {x: 56.775, y: 0.1649998}
+      - {x: 56.465, y: 0.1349999}
+    - - {x: 38.335, y: 0.1349999}
+      - {x: 38.205006, y: 0.1549996}
+      - {x: 38.055, y: 0.175}
+      - {x: 37.784996, y: 0.1749998}
+      - {x: 37.635, y: 0.155}
+      - {x: 37.42499, y: 0.1150012}
+      - {x: 37.294994, y: 0.1450002}
+      - {x: 37.065, y: 0.1649999}
+      - {x: 36.534996, y: 0.16499971}
+      - {x: 36.385002, y: 0.14499961}
+      - {x: 36.255, y: 0.1149999}
+      - {x: 36.104996, y: 0.064998604}
+      - {x: 36.055, y: 0.0349848}
+      - {x: 36.055, y: -0.17500341}
+      - {x: 36.085, y: -0.2750025}
+      - {x: 36.165, y: -0.4050015}
+      - {x: 36.205, y: -0.4650002}
+      - {x: 36.305004, y: -0.5950017}
+      - {x: 36.415005, y: -0.6950017}
+      - {x: 36.525, y: -0.7449998}
+      - {x: 36.705006, y: -0.81500083}
+      - {x: 36.865, y: -0.86499983}
+      - {x: 37.145004, y: -0.92500013}
+      - {x: 37.395, y: -0.945}
+      - {x: 37.815006, y: -0.9450051}
+      - {x: 37.895004, y: -1.0050013}
+      - {x: 38.075005, y: -1.0650005}
+      - {x: 38.155, y: -1.075}
+      - {x: 38.515003, y: -1.074999}
+      - {x: 38.86501, y: -0.9750017}
+      - {x: 38.945004, y: -0.9950006}
+      - {x: 39.065, y: -1.015}
+      - {x: 39.165, y: -1.025}
+      - {x: 39.475, y: -1.0249999}
+      - {x: 39.725006, y: -0.9950018}
+      - {x: 39.815002, y: -1.0250001}
+      - {x: 40.215008, y: -1.0350074}
+      - {x: 40.22501, y: -1.0450001}
+      - {x: 40.405, y: -1.045}
+      - {x: 40.695004, y: -1.0250009}
+      - {x: 40.875004, y: -1.065}
+      - {x: 41.135, y: -1.065}
+      - {x: 41.325, y: -1.055}
+      - {x: 41.565, y: -1.0249999}
+      - {x: 41.655003, y: -1.0049996}
+      - {x: 41.735004, y: -0.985}
+      - {x: 41.905003, y: -0.9850005}
+      - {x: 42.235004, y: -1.0550001}
+      - {x: 42.625004, y: -1.0449994}
+      - {x: 42.865, y: -0.985}
+      - {x: 43.155006, y: -0.9150011}
+      - {x: 43.255005, y: -0.935}
+      - {x: 43.595005, y: -0.94499964}
+      - {x: 43.875004, y: -0.894999}
+      - {x: 43.995003, y: -0.8449993}
+      - {x: 44.115005, y: -0.8149996}
+      - {x: 44.195, y: -0.805}
+      - {x: 44.445004, y: -0.75499773}
+      - {x: 44.575005, y: -0.6749982}
+      - {x: 44.805004, y: -0.4549968}
+      - {x: 44.925, y: -0.2549968}
+      - {x: 44.945, y: -0.1749972}
+      - {x: 44.94499, y: -0.0049921}
+      - {x: 44.834995, y: 0.075001}
+      - {x: 44.735, y: 0.1250006}
+      - {x: 44.514996, y: 0.18499981}
+      - {x: 44.375004, y: 0.17499991}
+      - {x: 44.194996, y: 0.1449999}
+      - {x: 44.035, y: 0.1349997}
+      - {x: 43.864998, y: 0.1050002}
+      - {x: 43.585, y: 0.1349999}
+      - {x: 43.215, y: 0.1350002}
+      - {x: 42.975, y: 0.175}
+      - {x: 42.794994, y: 0.1949999}
+      - {x: 42.264996, y: 0.19499901}
+      - {x: 42.01499, y: 0.1250008}
+      - {x: 41.694996, y: 0.17499991}
+      - {x: 41.385, y: 0.1649999}
+      - {x: 41.195, y: 0.155}
+      - {x: 40.915, y: 0.165}
+      - {x: 40.655, y: 0.1949998}
+      - {x: 40.525, y: 0.20499991}
+      - {x: 40.474995, y: 0.2049996}
+      - {x: 40.355, y: 0.18499981}
+      - {x: 40.255, y: 0.1549992}
+      - {x: 40.164993, y: 0.1150019}
+      - {x: 39.985, y: 0.1550002}
+      - {x: 39.914997, y: 0.1650002}
+      - {x: 39.835, y: 0.175}
+      - {x: 39.425, y: 0.17499991}
+      - {x: 39.205, y: 0.1550001}
+      - {x: 39.065, y: 0.1649999}
+      - {x: 38.774998, y: 0.1649998}
+      - {x: 38.465, y: 0.1349999}
+    - - {x: 2.3350012, y: 0.1349999}
+      - {x: 2.2050023, y: 0.1549996}
+      - {x: 2.0549989, y: 0.175}
+      - {x: 1.784998, y: 0.1749998}
+      - {x: 1.6350006, y: 0.155}
+      - {x: 1.4249946, y: 0.1150012}
+      - {x: 1.294998, y: 0.1450002}
+      - {x: 1.0649993, y: 0.1649999}
+      - {x: 0.5349981, y: 0.16499971}
+      - {x: 0.3849987, y: 0.14499961}
+      - {x: 0.255, y: 0.1149999}
+      - {x: 0.1049972, y: 0.0649985}
+      - {x: 0.0550003, y: 0.0349849}
+      - {x: 0.0550014, y: -0.17500341}
+      - {x: 0.0850016, y: -0.2750025}
+      - {x: 0.1650008, y: -0.4050015}
+      - {x: 0.2050002, y: -0.4650002}
+      - {x: 0.3050021, y: -0.5950017}
+      - {x: 0.4150038, y: -0.6950017}
+      - {x: 0.5249998, y: -0.7449998}
+      - {x: 0.7050023, y: -0.81500083}
+      - {x: 0.86499953, y: -0.86499983}
+      - {x: 1.1450019, y: -0.92500013}
+      - {x: 1.3950015, y: -0.945}
+      - {x: 1.8150069, y: -0.9450051}
+      - {x: 1.895004, y: -1.0050013}
+      - {x: 2.075003, y: -1.0650005}
+      - {x: 2.1550012, y: -1.075}
+      - {x: 2.5150027, y: -1.074999}
+      - {x: 2.865007, y: -0.9750017}
+      - {x: 2.9450028, y: -0.99500054}
+      - {x: 3.065, y: -1.0150001}
+      - {x: 3.1650012, y: -1.025}
+      - {x: 3.4750013, y: -1.0249999}
+      - {x: 3.7250056, y: -0.9950018}
+      - {x: 3.8150036, y: -1.0250001}
+      - {x: 4.2150073, y: -1.0350072}
+      - {x: 4.225011, y: -1.0450001}
+      - {x: 4.405, y: -1.045}
+      - {x: 4.695004, y: -1.0250009}
+      - {x: 4.875003, y: -1.065}
+      - {x: 5.1350007, y: -1.065}
+      - {x: 5.3250012, y: -1.055}
+      - {x: 5.565001, y: -1.0249999}
+      - {x: 5.655001, y: -1.0049996}
+      - {x: 5.735003, y: -0.985}
+      - {x: 5.905002, y: -0.9850005}
+      - {x: 6.2350035, y: -1.0550001}
+      - {x: 6.6250033, y: -1.0449994}
+      - {x: 6.8650002, y: -0.985}
+      - {x: 7.1550055, y: -0.9150011}
+      - {x: 7.2550025, y: -0.935}
+      - {x: 7.595003, y: -0.94499964}
+      - {x: 7.8750024, y: -0.894999}
+      - {x: 7.9950023, y: -0.8449993}
+      - {x: 8.115003, y: -0.8149996}
+      - {x: 8.195, y: -0.805}
+      - {x: 8.445004, y: -0.75499773}
+      - {x: 8.575002, y: -0.6749982}
+      - {x: 8.805002, y: -0.4549968}
+      - {x: 8.925, y: -0.2549968}
+      - {x: 8.945, y: -0.1749972}
+      - {x: 8.944989, y: -0.0049921}
+      - {x: 8.834998, y: 0.075001}
+      - {x: 8.734999, y: 0.1250006}
+      - {x: 8.514996, y: 0.18499981}
+      - {x: 8.374999, y: 0.17499991}
+      - {x: 8.194999, y: 0.1449998}
+      - {x: 8.034999, y: 0.1349997}
+      - {x: 7.864996, y: 0.1050002}
+      - {x: 7.584999, y: 0.1349999}
+      - {x: 7.214998, y: 0.1350002}
+      - {x: 6.975, y: 0.175}
+      - {x: 6.7949986, y: 0.1949999}
+      - {x: 6.264997, y: 0.19499901}
+      - {x: 6.014995, y: 0.1250008}
+      - {x: 5.694998, y: 0.17499991}
+      - {x: 5.3850017, y: 0.1649999}
+      - {x: 5.1950006, y: 0.155}
+      - {x: 4.914999, y: 0.165}
+      - {x: 4.6550007, y: 0.1949998}
+      - {x: 4.5249987, y: 0.20499991}
+      - {x: 4.4749975, y: 0.2049996}
+      - {x: 4.354999, y: 0.1849997}
+      - {x: 4.2549987, y: 0.1549992}
+      - {x: 4.164992, y: 0.1150019}
+      - {x: 3.9849985, y: 0.1550002}
+      - {x: 3.914998, y: 0.1650002}
+      - {x: 3.8349988, y: 0.175}
+      - {x: 3.4249992, y: 0.17499991}
+      - {x: 3.2049987, y: 0.1550001}
+      - {x: 3.0649993, y: 0.1649999}
+      - {x: 2.7749984, y: 0.1649998}
+      - {x: 2.4649978, y: 0.1349999}
+  m_VertexDistance: 0.0005
+  m_OffsetDistance: 0.00005
+  m_UseDelaunayMesh: 0
+  m_CompositeGameObject: {fileID: 6291184291390458104}
+--- !u!1 &6423142684661488370
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5585105048270979209}
+  - component: {fileID: 448429938226957464}
+  - component: {fileID: 8740764365718979529}
+  m_Layer: 0
+  m_Name: stufftiles
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5585105048270979209
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6423142684661488370}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 1.22, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3201192432863851963}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1839735485 &448429938226957464
+Tilemap:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6423142684661488370}
+  m_Enabled: 1
+  m_Tiles:
+  - first: {x: 49, y: 3, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 18
+      m_TileSpriteIndex: 18
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 18, y: 4, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 17
+      m_TileSpriteIndex: 17
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 1, y: 6, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 19
+      m_TileSpriteIndex: 19
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  m_AnimatedTiles: {}
+  m_TileAssetArray:
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: efcb579d544f7da42a88309ea2061699, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: c03c7f6a11cfc284fa17ab17140923cd, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 097443e636c81d3408db0876fca91e53, type: 2}
+  m_TileSpriteArray:
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 1
+    m_Data: {fileID: 1183935887, guid: 578f01ff036dbe04e93390497176cd55, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1268501512, guid: 578f01ff036dbe04e93390497176cd55, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1523268305, guid: 578f01ff036dbe04e93390497176cd55, type: 3}
+  m_TileMatrixArray:
+  - m_RefCount: 3
+    m_Data:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+  m_TileColorArray:
+  - m_RefCount: 3
+    m_Data: {r: 1, g: 1, b: 1, a: 1}
+  m_TileObjectToInstantiateArray: []
+  m_AnimationFrameRate: 1
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Origin: {x: -1, y: -8, z: 0}
+  m_Size: {x: 57, y: 19, z: 1}
+  m_TileAnchor: {x: 0.5, y: 0.5, z: 0}
+  m_TileOrientation: 0
+  m_TileOrientationMatrix:
+    e00: 1
+    e01: 0
+    e02: 0
+    e03: 0
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: 0
+    e20: 0
+    e21: 0
+    e22: 1
+    e23: 0
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+--- !u!483693784 &8740764365718979529
+TilemapRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6423142684661488370}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: -518337743
+  m_SortingLayer: 3
+  m_SortingOrder: 0
+  m_ChunkSize: {x: 32, y: 32, z: 32}
+  m_ChunkCullingBounds: {x: 2.565, y: 6.305, z: 0}
+  m_MaxChunkCount: 16
+  m_MaxFrameAge: 16
+  m_SortOrder: 0
+  m_Mode: 0
+  m_DetectChunkCullingBounds: 0
+  m_MaskInteraction: 0
+--- !u!1 &8165871355610471665
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5751221021196938685}
+  - component: {fileID: 7384511289814600659}
+  m_Layer: 0
+  m_Name: Ground7
+  m_TagString: Box
+  m_Icon: {fileID: 1206586993520771344, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5751221021196938685
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8165871355610471665}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.62, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3201192432863851963}
+  - {fileID: 8059432282052366348}
+  - {fileID: 2266677258618011778}
+  - {fileID: 4702974541490873545}
+  - {fileID: 7443449940956980393}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!61 &7384511289814600659
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8165871355610471665}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 34.061043, y: 7.737358}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 68.174286, y: 33.034065}
+  m_EdgeRadius: 0
